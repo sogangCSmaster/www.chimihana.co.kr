@@ -1,0 +1,16 @@
+# 원본 다운로드 (참조용 — 깃에는 포함하지 않음)
+_raw/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# 임시 파일
+*.bak
+*.tmp
+*.log

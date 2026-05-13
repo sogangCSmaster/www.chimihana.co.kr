@@ -1,0 +1,104 @@
+@font-face{font-family:'Poppins-Bold'; src:url('/fonts/Poppins-Bold.ttf')}
+@font-face{font-family:'Poppins-Medium'; src:url('/fonts/Poppins-Medium.ttf')}
+@font-face{font-family:'Poppins-Regular'; src:url('/fonts/Poppins-Regular.ttf')}
+@font-face{font-family:'AppleSDGothicNeoM'; src:url('/fonts/AppleSDGothicNeoM.ttf')}
+@font-face{font-family:'AppleSDGothicNeoR'; src:url('/fonts/AppleSDGothicNeoR.ttf')}
+@font-face{font-family:'AppleSDGothicNeoUL'; src:url('/fonts/AppleSDGothicNeoUL.ttf')}
+@font-face{font-family:'AppleSDGothicNeoSB'; src:url('/fonts/AppleSDGothicNeoSB.ttf')}
+body {
+    padding-top: 62px;
+    word-break: keep-all;
+}
+a, a:hover, a:active {
+    text-decoration: none;
+    color: inherit;
+}
+.img-fluid {
+    width: 100%;
+}
+#commonNav {
+    padding: 15px;
+    border-bottom: 2px solid #D1D1D1;
+}
+#commonNav>.navbar-toggler {
+    padding: 0;
+    border: none;
+}
+#commonNav>.navbar-toggler:focus {
+    outline: 0;
+}
+
+.scroll-sticky-header, .scroll-sticky-footer {
+    transition: transform 0.2s;
+}
+.scroll-down .scroll-sticky-header {
+    transform: translate3d(0, -100%, 0);
+}
+.scroll-up .scroll-sticky-header {
+    transform: none;
+}
+
+.scroll-down .scroll-sticky-footer {
+    transform: none;
+}
+.scroll-up .scroll-sticky-footer {
+    transform: translate3d(0, 100%, 0);
+}
+
+.accordion-btn {
+    font: 15px "Poppins-Medium";
+    letter-spacing: -0.11px;
+    padding: 12px 0;
+}
+.accordion-btn[aria-expanded=true] {
+    color: #F85656;
+}
+.accordion-btn[aria-expanded=false] {
+    color: #5B3E38;
+}
+.accordion-collapse {
+    padding: 9px 0;
+    background-color: #FFF7F7;
+    border-top: 1px solid #D1D1D1;
+}
+.accordion-item {
+    padding: 9px 0;
+    font: 14px "AppleSDGothicNeoR";
+    letter-spacing: -0.1px;
+    color: #5B3E38;
+}
+
+.modal {
+    height: 100%;
+    padding: 120px 0px;
+    z-index: 2023;
+}
+.modal-dialog.modal-dialog-centered.modal-lg {
+    max-width:unset;
+    min-width: unset;
+    margin: 0px;
+}
+.modal-content> .modal-header {
+    padding: 10px 10px 4px;
+    background-color: #ffffff;
+    
+}
+.modal-title {
+    font: 15px AppleSDGothicNeoR; color: #413939; letter-spacing: 0.12px;
+    padding-top: 6px;
+}
+.modal-header .close {
+    margin: 0px;
+    padding: 0px;
+}
+.modal-body {
+    padding: 20px 10px;
+}
+.madal-body-textleft {
+    color: #413939; 
+    text-align: left;
+    letter-spacing: -0.12px;
+}
+.modal-backdrop {
+    z-index: 2022;
+}

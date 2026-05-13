@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /m/
+Disallow: /_raw/
+Disallow: /admin
+
+Sitemap: https://www.chimihana.co.kr/sitemap.xml

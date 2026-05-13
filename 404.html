@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>페이지를 찾을 수 없습니다 - 취미하나</title>
+<meta name="robots" content="noindex">
+<link rel="shortcut icon" href="https://www.chimihana.co.kr/images/favicon.png">
+<link rel="stylesheet" href="/css/bootstrap.min.css">
+<link rel="stylesheet" href="/css/common-pc.css">
+<!--device-redirect-injected-->
+<script>
+(function () {
+  var ua = navigator.userAgent || '';
+  var isMobileUA = /Mobile|Android|iPhone|iPad|iPod|Opera Mini|IEMobile|webOS|BlackBerry/i.test(ua);
+  var path = location.pathname;
+  var qs = location.search;
+  if (qs.indexOf('nomo=1') !== -1) { try { localStorage.setItem('forceVersion', 'pc'); } catch (e) {} return; }
+  if (qs.indexOf('mo=1')   !== -1) { try { localStorage.setItem('forceVersion', 'mo'); } catch (e) {} return; }
+  var forced = null;
+  try { forced = localStorage.getItem('forceVersion'); } catch (e) {}
+  if (forced === 'pc') return;
+  if (forced === 'mo') {
+    if (path.indexOf('/m/') !== 0 && path !== '/m') location.replace('/m' + (path === '/' ? '/' : path) + qs);
+    return;
+  }
+  var onMobilePath = path.indexOf('/m/') === 0 || path === '/m';
+  if (isMobileUA && !onMobilePath) location.replace('/m' + (path === '/' ? '/' : path) + qs);
+})();
+</script>
+<style>
+  body {
+    font-family: AppleSDGothicNeoR, sans-serif;
+    color: #413939;
+    text-align: center;
+    padding: 80px 20px;
+    min-height: 60vh;
+  }
+  .nf-code {
+    font-family: Poppins-Bold, sans-serif;
+    font-size: 96px;
+    color: #E95F5F;
+    margin: 0;
+    line-height: 1;
+  }
+  .nf-title {
+    font-size: 24px;
+    margin: 20px 0 10px;
+    color: #5B3E38;
+  }
+  .nf-desc {
+    font-size: 16px;
+    color: #919191;
+    margin-bottom: 36px;
+  }
+  .nf-home {
+    display: inline-block;
+    padding: 12px 32px;
+    background-color: #E95F5F;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 0;
+    font-size: 14px;
+  }
+  .nf-home:hover { background-color: #d44d4d; color: #fff; }
+</style>
+</head>
+<body>
+<div class="nf-code">404</div>
+<div class="nf-title">페이지를 찾을 수 없습니다</div>
+<div class="nf-desc">요청하신 페이지가 존재하지 않거나 주소가 변경되었습니다.</div>
+<a class="nf-home" href="/">홈으로 돌아가기</a>
+</body>
+</html>
